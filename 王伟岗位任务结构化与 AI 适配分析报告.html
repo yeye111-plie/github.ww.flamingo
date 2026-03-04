@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<!-- saved from url=(0178)file:///D:/Downloads/%E7%8E%8B%E4%BC%9F%E5%B2%97%E4%BD%8D%E4%BB%BB%E5%8A%A1%E7%BB%93%E6%9E%84%E5%8C%96%E4%B8%8E%20AI%20%E9%80%82%E9%85%8D%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岗位任务结构化与 AI 适配分析报告</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #fff;
+            padding: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            /* 关键：开启内容可编辑 */
+            outline: none; 
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 40px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 25px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f2f6fc;
+            color: #2c3e50;
+            font-weight: bold;
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        .tag-a { color: #27ae60; font-weight: bold; }
+        .tag-b { color: #f39c12; font-weight: bold; }
+        .tag-c { color: #c0392b; font-weight: bold; }
+        
+        .summary-box {
+            background-color: #eef7fb;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #d6eaf8;
+            margin-top: 20px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+        
+        /* 打印样式优化 */
+        @media print {
+            body { background-color: #fff; padding: 0; }
+            .container { box-shadow: none; padding: 0; width: 100%; max-width: 100%; }
+            h2 { border-left: none; padding-left: 0; border-bottom: 1px solid #ccc; }
+            .no-print { display: none; }
+        }
+
+        /* 提示用户可编辑的浮动条 */
+        .edit-hint {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #333;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            animation: fadeOut 5s forwards;
+            animation-delay: 3s;
+        }
+        @keyframes fadeOut {
+            to { opacity: 0; visibility: hidden; }
+        }
+    </style>
+</head>
+<body contenteditable="true">
+
+    <div class="edit-hint">💡 提示：您可以直接点击页面上的任何文字进行修改编辑</div>
+
+    <div class="container">
+        <h1 contenteditable="true">岗位任务结构化与 AI 适配分析报告</h1>
+        <p style="text-align: center; color: #7f8c8d; font-size: 0.9em;" contenteditable="true">汇报人：[王伟] &nbsp;|&nbsp; 日期：2026 年 3 月 4 日</p>
+
+        <h2 contenteditable="true">一、岗位核心任务清单</h2>
+        <p contenteditable="true">（共 23 项核心任务，按执行/协作/判断分类）</p>
+
+        <table contenteditable="true">
+            <thead>
+                <tr>
+                    <th style="width: 5%;">序号</th>
+                    <th style="width: 15%;">任务类型</th>
+                    <th style="width: 80%;">任务名称</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>执行</td><td>每日早晨数据检查</td></tr><tr><td>2</td><td>执行</td><td>前台价格/优惠券/库存状态巡检</td></tr>
+                <tr><td>3</td><td>执行</td><td>竞品价格/活动/主图信息监控与录入</td></tr>
+                <tr><td>4</td><td>执行</td><td>广告账户基础规则化调价（ROI/转化阈值）</td></tr>
+                <tr><td>5</td><td>执行</td><td>商品标题/详情页违禁词扫描自查</td></tr>
+                <tr><td>6</td><td>执行</td><td>库存周转天数计算与库龄预警</td></tr>
+                <tr><td>7</td><td>执行</td><td>平台活动报名资格初筛</td></tr>
+                <tr><td>8</td><td>执行</td><td>日报数据汇总与草稿生成</td></tr>
+                <tr><td>9</td><td>协作</td><td>评价与问答回复（话术生成 + 人工把关）</td></tr>
+                <tr><td>10</td><td>协作</td><td>采销日常对接（补货建议 + 沟通博弈）</td></tr>
+                <tr><td>11</td><td>协作</td><td>周度数据异动分析与对策制定</td></tr>
+                <tr><td>12</td><td>协作</td><td>付费推广周计划预算分配</td></tr>
+                <tr><td>13</td><td>协作</td><td>行业趋势调研与标题关键词优化</td></tr>
+                <tr><td>14</td><td>协作</td><td>突发客诉/舆情处理方案制定</td></tr>
+                <tr><td>15</td><td>协作</td><td>主图/详情页优化并下需求</td></tr>
+                <tr><td>16</td><td>协作</td><td>店铺未来3个月销量预测</td></tr>
+                <tr><td>17</td><td>判断</td><td>S 级大促作战地图制定与资源统筹</td></tr>
+                <tr><td>18</td><td>判断</td><td>月度经营目标制定与促销拆解</td></tr>
+                <tr><td>19</td><td>判断</td><td>滞销品清仓决策（打折/报废/止损）</td></tr>
+                <tr><td>20</td><td>判断</td><td>平台新规则应对策略与创新玩法探索</td></tr>
+                <tr><td>21</td><td>判断</td><td>采销深层关系维护与情感链接</td></tr>
+                <tr><td>22</td><td>判断</td><td>跨部门复杂问题协调（设计/仓库/财务）</td></tr>
+                <tr><td>23</td><td>判断</td><td>店铺整体视觉风格与品牌调性把控</td></tr>
+            </tbody>
+        </table>
+
+        <h2 contenteditable="true">二、A/B/C 分类 + AI 适配校验</h2>
+        <p contenteditable="true"><b>A类8条；B类8条；C类7条</b></p>
+
+        <table contenteditable="true">
+            <thead>
+                <tr>
+                    <th style="width: 5%;">序号</th>
+                    <th style="width: 10%;">分类</th>
+                    <th style="width: 25%;">任务名称</th>
+                    <th style="width: 20%;">分类理由</th>
+                    <th style="width: 20%;">AI 适配情况</th>
+                    <th style="width: 20%;">搜索/应用结果</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- A 类 -->
+                <tr><td>1</td><td><span class="tag-a">A 类</span></td><td>每日早晨数据检查</td><td>流程化/数据密集/可标准化</td><td>☑ 人工代 AI<br></td><td>导出仍需人工</td></tr>
+                <tr><td>2</td><td><span class="tag-a">A 类</span></td><td>前台巡检</td><td>规则明确/重复性高</td><td>☑ 人工代 AI</td><td>千问貌似可以，需要核实；目前是手动</td></tr>
+                <tr><td>3</td><td><span class="tag-a">A 类</span></td><td>竞品监控录入</td><td>数据密集/可批量生成</td><td>☑ 人工代 AI<br></td><td>同序号3</td></tr>
+                <tr><td>4</td><td><span class="tag-a">A 类</span></td><td>广告基础调价</td><td>基于规则执行</td><td>☑ 人工代 AI<br></td><td>实际调整由人工操作</td></tr>
+                <tr><td>5</td><td><span class="tag-a">A 类</span></td><td>违禁词扫描</td><td>基于规则匹配</td><td>☑ 已用 AI</td><td>给到产品标题，AI可以非常全面检测违规</td></tr>
+                <tr><td>6</td><td><span class="tag-a">A 类</span></td><td>库存预警计算</td><td>公式固定/数据密集</td><td><span style="background-color: rgb(255, 255, 255);">☑ 人工代 AI</span><br></td><td>目前使用公式自动更新；后续可以使用AI给到库存建议</td></tr>
+                <tr><td>7</td><td><span class="tag-a">A 类</span></td><td>活动报名初筛</td><td>规则明确/可标准化</td><td><span style="background-color: rgb(255, 255, 255);">☑ 人工代 AI</span><br></td><td>可用AI快速算出底价，进行初筛</td></tr>
+                <tr><td>8</td><td><span class="tag-a">A 类</span></td><td>日报汇总生成</td><td>流程化/可复刻</td><td><span style="background-color: rgb(255, 255, 255);">☑ 人工代 AI</span><br></td><td>目前没有找到方法接入店铺后台；<br>目前是用公式自动更新的</td></tr>
+                
+                <!-- B 类 -->
+                <tr><td>9</td><td><span class="tag-b">B 类</span></td><td>评价与问答回复</td><td>需人工判断情绪与特殊补偿</td><td>☑ 已协同</td><td>可以使用AI生成话术回复</td></tr>
+                <tr><td>10</td><td><span class="tag-b">B 类</span></td><td>采销日常对接</td><td>需经验判断与博弈沟通</td><td>☑ 人工代 AI<br></td><td>数据辅助建议，人工负责关系</td></tr>
+                <tr><td>11</td><td><span class="tag-b">B 类</span></td><td>周度数据复盘</td><td>需洞察逻辑与深层归因</td><td>☑ 已协同</td><td>整理数据以及初步判断，让AI进行自主判断，结合AI和自己的判断输出最终结果</td></tr>
+                <tr><td>12</td><td><span class="tag-b">B 类</span></td><td>推广计划预算</td><td>需战略取舍与节奏把控</td><td><span style="background-color: rgb(250, 250, 250);">☑ 人工代 AI</span></td><td>日预算在月规划中已做好，分配预算需要手动</td></tr>
+                <tr><td>13</td><td><span class="tag-b">B 类</span></td><td>标题关键词优化</td><td>需品牌调性判断</td><td>☑ 已协同</td><td>给到推广大盘关键词，可以让AI选择最棒的词，进行标题拟定</td></tr>
+                <tr><td>14</td><td><span class="tag-b">B 类</span></td><td>突发客诉处理</td><td>需风险把控与升级决策</td><td>☑ 已协同</td><td>话术库辅助，人工法律评估</td></tr>
+                <tr><td>15</td><td><span class="tag-b">B 类</span></td><td>设计需求下达</td><td>需创意传达与审美指导</td><td>☑ 已协同</td><td>数据指出问题，人工提炼卖点</td></tr>
+                <tr><td>16</td><td><span class="tag-b">B 类</span></td><td>供应链销量预测</td><td>需综合修正与产能考量</td><td>☑ 人工代 AI<br></td><td>后台报表生成数据，人工做版预估，和AI进行比对，挑选合理的使用</td></tr>
+
+                <!-- C 类 -->
+                <tr><td>17</td><td><span class="tag-c">C 类</span></td><td>S 级大促统筹</td><td>跨部门协调/承担结果/指挥</td><td>人工</td><td>无</td></tr>
+                <tr><td>18</td><td><span class="tag-c">C 类</span></td><td>月度目标制定</td><td>商业洞察/非标准化决策</td><td>人工<br></td><td><span style="background-color: rgb(255, 255, 255);">无</span><br></td></tr>
+                <tr><td>19</td><td><span class="tag-c">C 类</span></td><td>滞销品清仓决策</td><td>损益权衡/责任承担</td><td><span style="background-color: rgb(241, 241, 241);">人工</span><br></td><td><span style="background-color: rgb(255, 255, 255);">无</span><br></td></tr>
+                <tr><td>20</td><td><span class="tag-c">C 类</span></td><td>新规则创新应对</td><td>创新思维/试错精神</td><td>人工<br></td><td><span style="background-color: rgb(255, 255, 255);">后期可协同</span><br></td></tr>
+                <tr><td>21</td><td><span class="tag-c">C 类</span></td><td>采销关系维护</td><td>情感链接/人际社交</td><td>☑ 已协同<br></td><td>逢年过节可以使用AI生成问候语</td></tr>
+                <tr><td>22</td><td><span class="tag-c">C 类</span></td><td>跨部门复杂协调</td><td>影响力/谈判技巧</td><td>☑ 已协同<br></td><td>话术生成，一般用不到</td></tr><tr><td>23</td><td><span class="tag-c">C 类</span></td><td>视觉风格把控</td><td>审美/品牌灵魂</td><td>☑ 已协同<br></td><td>把人群数据喂给AI，让它出版式，再进行调整</td></tr></tbody></table><br>
+
+        <h2 contenteditable="true">三、关键总结与规划</h2>
+        
+        <div class="summary-box" contenteditable="true">
+            <h3 contenteditable="true">1. A/B/C 耗时占比分析</h3>
+            <ul contenteditable="true">
+                <li><strong>A 类 (AI 全承接)：</strong>&nbsp;30% | 自动化报表公式可以用AI工具进行协同，其他无AI协同；</li>
+                <li><strong>B 类 (AI 协同)：</strong>&nbsp;50% | 在数据筛选上可以节省时间；</li>
+                <li><strong>C 类 (人类护城河)：</strong> 20% | 在数据上能用到，节省汇总时间，直接基于数据开始思考结论。</li>
+            </ul>
+
+            <h3 contenteditable="true">2. 建议立即移交 AI/自动化的任务清单</h3>
+            <p contenteditable="true">
+                序号 1 (后台数据抓取)、序号 2 (前台巡检)、序号 3 (竞品监控)、序号 5 (违禁词扫描)、序号 6 (库存预警)、序号 8 (日报汇总)。
+                <br><em>预期效果：释放约 40% 的日常操作时间。</em>
+            </p><p contenteditable="true"><b>难点：各平台都有反爬虫系统，所以后台数据抓取/前台巡检/竞品监控的工作都还不能实行。</b></p><p contenteditable="true"><b>预期效果实际为：释放约20%的日常操作时间（主要提升在库存预警）</b></p>
+
+            <h3 contenteditable="true">3. 需领导协助解决的工具/权限</h3>
+            <p contenteditable="true">目前无</p>
+
+            <h3 contenteditable="true">4. 未来 3 年重点规划</h3>
+            <ul contenteditable="true">
+                <li><strong>淘汰 A 类任务：</strong> <span class="highlight">8</span> 条（实现全流程自动化，<b>前提是AI能写出能满足需求的爬虫</b>）。</li>
+                <li><strong>强化 B 类协同能力：</strong> <span class="highlight">3</span> 项（数据深度洞察力、策略规划力、人机协作沟通力）。</li>
+                <li><strong>深耕 C 类能力：</strong> <span class="highlight">3</span> 项（复杂局势决策力、跨部门资源整合力、商业敏锐度与创新思维）。</li>
+            </ul>
+
+            <h3 contenteditable="true">5. 核心升级方向</h3>
+            <p contenteditable="true" style="font-style: italic; border-left: 4px solid #e74c3c; padding-left: 15px;">
+                从“执行型运营”向<strong>“策略型操盘手”</strong>转型。<br>
+                将重复性、流程化的 A 类工作全面交给 AI 与自动化工具，释放时间与精力，聚焦于高价值的商业决策、复杂协调与创新策略制定，构建不可替代的职业护城河。
+            </p>
+        </div>
+        
+        <p style="margin-top: 50px; text-align: center; color: #999; font-size: 12px;" contenteditable="true">
+            * 注：本报告内容支持在线直接编辑，修改后可通过浏览器“打印”功能保存为 PDF。
+        </p>
+    </div>
+
+    <script>
+        // 禁止某些默认行为，确保编辑体验流畅
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Tab') {
+                e.preventDefault();
+                document.execCommand('insertText', false, '    ');
+            }
+        });
+    </script>
+
+</body></html>
